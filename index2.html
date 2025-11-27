@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atualizar Filme - Cine Estelar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎥 ATUALIZAR FILME DA SEMANA</h1>
+    <p>Adicione ou atualize as informações do novo filme em cartaz</p>
+  </header>
+
+  <main>
+    <section id="atualizar">
+      <h2>Formulário de Atualização</h2>
+      <form id="formFilme">
+        <label for="titulo">Titulo do Filme:</label>
+        <input type="text" id="titulo" placeholder="Digite o título do filme" required>
+
+        <label for="sinopse">Sinopse:</label>
+        <textarea id="sinopse" rows="4" placeholder="Escreva a sinopse do filme" required></textarea>
+
+        <label for="trailer">Link do Trailer (YouTube):</label>
+        <input type="url" id="trailer" placeholder="https://youtube.com/..." required>
+
+        <button type="submit">Atualizar Filme</button>
+      </form>
+    </section>
+
+    <section id="filmeAtualizado">
+      <h2>Pre-visualização do Filme</h2>
+      <div id="conteudoFilme">
+        <p>Nenhum filme atualizado ainda</p>
+      </div>
+    </section>
+
+    <a href="index.html" class="voltar">🔙VOLTAR PARA PAGINA PRINCIPAL</a>
+  </main>
+
+  <footer>
+    <p>🍿 Cine Estelar 2025 🍿</p>
+  </footer>
+
+  <script src="script2.js"></script>
+</body>
+</html>
